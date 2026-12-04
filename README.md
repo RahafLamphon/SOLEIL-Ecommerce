@@ -33,7 +33,7 @@ SOLEIL is a portfolio concept. The brand, product names, descriptions, and price
 ## Screenshots
 ## Homepage Preview
 
-![SOLEIL Homepage](homepage 1 .png)
+![SOLEIL Homepage](assets/Home Page 1.png)
 
 ```md
 ![SOLEIL storefront](assets/storefront.png)
