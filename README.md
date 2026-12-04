@@ -3,8 +3,7 @@
 A responsive front-end e-commerce concept for a fictional contemporary eyewear brand.
 
 ## Live demo
-Open `index.html` in a browser, or enable GitHub Pages for this repository:
-**Settings → Pages → Deploy from a branch → `main` → `/ (root)`**.
+[🌐 Visit SOLEIL — Live Website](https://rahaflamphon.github.io/SOLEIL-Ecommerce/)
 
 ## Features
 - Responsive storefront layout for desktop and mobile
