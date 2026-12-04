@@ -31,7 +31,9 @@ No build tools or dependencies are required.
 SOLEIL is a portfolio concept. The brand, product names, descriptions, and prices are fictional demo content. The cart is client-side only; there is no backend, inventory service, account system, or payment integration.
 
 ## Screenshots
-Add your own screenshots to the `assets/` folder and embed them here, for example:
+## Homepage Preview
+
+![SOLEIL Homepage](homepage 1 .png)
 
 ```md
 ![SOLEIL storefront](assets/storefront.png)
